@@ -1,0 +1,33 @@
+{
+  "name": "alumnx-fde-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Backend API for Alumnx AI Labs FDE Talent Hunt Agent",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed:kb": "node scripts/seedKB.js",
+    "eval:golden": "node scripts/evalGoldenSet.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "alumnx-fde-talent-hunt-agent": "file:..",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.1.0",
+    "mammoth": "^1.9.0",
+    "mongoose": "^8.13.2",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.2",
+    "openai": "^4.95.0",
+    "pdf-parse": "^1.1.1",
+    "redis": "^4.7.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

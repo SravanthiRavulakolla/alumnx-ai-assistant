@@ -1,0 +1,15 @@
+{
+  "name": "alumnx-fde-talent-hunt-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Alumnx AI Labs FDE Talent Hunt — WhatsApp-style RAG Agent, MCP Job Re-Ranking & Dual-Layer Analytics",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "seed:kb": "npm --prefix server run seed:kb",
+    "eval:golden": "npm --prefix server run eval:golden"
+  }
+}
